@@ -1,0 +1,111 @@
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ff6f61;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.food-gallery h2,
+.payment-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #6b4226;
+}
+
+.food-items {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.food-items img {
+    width: 180px;
+    height: 120px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.food-items img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+}
+
+.payment-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.payment-buttons button {
+    background: #ff9a76;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 25px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 154, 118, 0.6);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.payment-buttons button:hover {
+    background: #ff6f61;
+    transform: scale(1.05);
+}
+
+.confirmation {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2e7d32;
+    min-height: 2em;
+    margin-top: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #ff6f61;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 -4px 6px rgba(0,0,0,0.1);
+}
+
